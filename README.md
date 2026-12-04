@@ -25,4 +25,4 @@ To run the analysis, keep the five provided CSV files in the Capstone_2 reposito
 
 Video walkthrough
 
-Add the link to the 10-minute walkthrough here after recording.
+https://youtu.be/7ttd3z46fYM
